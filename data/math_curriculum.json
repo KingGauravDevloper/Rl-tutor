@@ -1,0 +1,39 @@
+{
+  "topics": [
+    {
+      "id": "addition_basic",
+      "name": "Basic Addition",
+      "questions": [
+        {"question": "What is 2 + 3?", "answer": "5", "difficulty": "easy"},
+        {"question": "What is 7 + 8?", "answer": "15", "difficulty": "easy"},
+        {"question": "What is 12 + 9?", "answer": "21", "difficulty": "medium"},
+        {"question": "What is 25 + 17?", "answer": "42", "difficulty": "medium"},
+        {"question": "What is 48 + 36?", "answer": "84", "difficulty": "hard"}
+      ],
+      "concepts": ["single_digit", "carry_over"]
+    },
+    {
+      "id": "subtraction_basic", 
+      "name": "Basic Subtraction",
+      "questions": [
+        {"question": "What is 5 - 2?", "answer": "3", "difficulty": "easy"},
+        {"question": "What is 10 - 4?", "answer": "6", "difficulty": "easy"},
+        {"question": "What is 15 - 8?", "answer": "7", "difficulty": "medium"}
+      ],
+      "concepts": ["single_digit", "borrowing"]
+    },
+    {
+  "topics": [
+    {
+      "id": "multiplication",
+      "name": "Basic Multiplication", 
+      "questions": [
+        {"question": "What is 3 × 4?", "answer": "12", "difficulty": "easy"},
+        {"question": "What is 7 × 8?", "answer": "56", "difficulty": "medium"},
+        {"question": "What is 12 × 15?", "answer": "180", "difficulty": "hard"}
+      ]
+    }
+  ]
+}
+  ]
+}
